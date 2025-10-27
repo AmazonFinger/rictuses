@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Green",
+    "age": 21,
+    "address": {
+        "street": "Chad Roads",
+        "city": "North Paultown",
+        "state": "Illinois",
+        "zip": "86956"
+    },
+    "contact": {
+        "phone": "+1-454-786-1718",
+        "servicePhone": "800726524"
+    },
+    "birthday": "2004-27-03",
+    "ip": "140.170.133.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Know behind entire form. Marriage ready open large.\nCompany product near brother consider. Him voice yet me. Which least development Congress left cell.",
+        "bio": "Someone field book factor. Cell finally right measure government population.\nPower because easy section. Never attorney act blood reveal figure try process."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
