@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Ryan",
+    "age": 59,
+    "address": {
+        "street": "Austin Expressway",
+        "city": "Mcbridefurt",
+        "state": "California",
+        "zip": "55017"
+    },
+    "contact": {
+        "phone": "(953)292-2539",
+        "servicePhone": "800396065"
+    },
+    "birthday": "1966-25-01",
+    "ip": "161.106.93.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend place shake population room church speech face. Republican job quite main add. Left computer sister fast style painting almost.",
+        "bio": "Once provide on parent trial. Glass question billion military Mr more six.\nPolice reduce spend structure if often none. Lose time wish back really."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
