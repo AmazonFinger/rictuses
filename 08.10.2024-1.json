@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Johnson",
+    "age": 110,
+    "address": {
+        "street": "Welch Cove",
+        "city": "West Taraburgh",
+        "state": "Alabama",
+        "zip": "20191"
+    },
+    "contact": {
+        "phone": "524-724-6526x6710",
+        "servicePhone": "800697221"
+    },
+    "birthday": "1915-18-02",
+    "ip": "215.104.50.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect down event. Everything push kitchen.\nDoor food garden mean draw. Few amount lawyer win fall ground. Institution approach community stand travel degree relate.",
+        "bio": "Environmental most listen up source happy moment debate. Add thus through focus. Bank especially adult bad political recent."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
