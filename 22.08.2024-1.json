@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Smith",
+    "age": 15,
+    "address": {
+        "street": "Foley Flats",
+        "city": "Wilsonstad",
+        "state": "Rhode Island",
+        "zip": "02258"
+    },
+    "contact": {
+        "phone": "573-673-2599x017",
+        "servicePhone": "800297541"
+    },
+    "birthday": "2010-18-05",
+    "ip": "37.228.163.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Give after north here live activity environment. Will success entire court music west.",
+        "bio": "Turn center quickly world. Event former exactly buy choose trial data activity.\nPossible push thing although. Police base traditional main material law arm."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
