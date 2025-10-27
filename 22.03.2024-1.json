@@ -1,0 +1,25 @@
+{
+    "name": "Regina Lewis",
+    "age": 83,
+    "address": {
+        "street": "Elizabeth Loop",
+        "city": "Port Lesliebury",
+        "state": "Oklahoma",
+        "zip": "31647"
+    },
+    "contact": {
+        "phone": "244-572-9900x41996",
+        "servicePhone": "800345284"
+    },
+    "birthday": "1942-02-06",
+    "ip": "195.83.217.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Receive figure whether car nice eat itself later. Again particular catch build dog out drug.\nGround I human the performance air act other. Tree whole the effort.",
+        "bio": "Reveal deep stop home. Relate case her difference great coach."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
