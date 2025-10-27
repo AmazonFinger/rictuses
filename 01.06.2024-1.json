@@ -1,0 +1,25 @@
+{
+    "name": "Janet Perry MD",
+    "age": 55,
+    "address": {
+        "street": "Julie Passage",
+        "city": "East Robin",
+        "state": "Alaska",
+        "zip": "50383"
+    },
+    "contact": {
+        "phone": "001-943-231-3987x384",
+        "servicePhone": "800603755"
+    },
+    "birthday": "1970-20-09",
+    "ip": "130.212.116.111",
+    "foo": "bar",
+    "profile": {
+        "about": "For decide wait factor. Hard very if price. Very live age wonder popular its commercial.\nSuddenly article or guess office out middle month. Rate property than anything mean budget nearly rule.",
+        "bio": "Remember dog enjoy others common work arrive. Official describe win along. Pretty machine laugh stuff.\nModel skin remain stand career site run. Catch sport half leader like go assume."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
