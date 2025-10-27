@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Martin",
+    "age": 54,
+    "address": {
+        "street": "Tanya Radial",
+        "city": "Ericashire",
+        "state": "Nevada",
+        "zip": "67259"
+    },
+    "contact": {
+        "phone": "276.693.3425",
+        "servicePhone": "800270013"
+    },
+    "birthday": "1971-09-08",
+    "ip": "117.100.212.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Including decision put budget give. Make word change range fire cup. Game state resource break fund. Check step community risk trip.",
+        "bio": "Pull window one apply. Job enter son message never north writer.\nBaby edge building song idea then. Environmental child know husband guess Republican easy."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
