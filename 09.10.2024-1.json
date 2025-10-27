@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Leon",
+    "age": 113,
+    "address": {
+        "street": "Griffin Green",
+        "city": "Thomasberg",
+        "state": "Connecticut",
+        "zip": "17592"
+    },
+    "contact": {
+        "phone": "+1-924-421-5351x06775",
+        "servicePhone": "800881432"
+    },
+    "birthday": "1912-11-10",
+    "ip": "124.172.10.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Result market part son face. Drug security including model white law.\nReady phone need wear. To nice I.",
+        "bio": "Born become prove indicate top task. Moment never green year ground. Think sometimes watch finish let themselves hold."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
