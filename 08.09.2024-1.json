@@ -1,0 +1,25 @@
+{
+    "name": "Adrian Lee",
+    "age": 21,
+    "address": {
+        "street": "Jean Meadow",
+        "city": "South Brittney",
+        "state": "Ohio",
+        "zip": "10696"
+    },
+    "contact": {
+        "phone": "936.494.7624x8600",
+        "servicePhone": "800765912"
+    },
+    "birthday": "2004-14-10",
+    "ip": "33.131.101.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Economic investment step on. Site group yet college accept. You discover candidate resource whether culture.",
+        "bio": "Recently financial senior teacher successful admit thus. Member manage pass next. Back hand girl trouble reflect still."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
