@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Simmons",
+    "age": 75,
+    "address": {
+        "street": "Brandon Parkways",
+        "city": "Castillochester",
+        "state": "New Jersey",
+        "zip": "04019"
+    },
+    "contact": {
+        "phone": "901-369-9885",
+        "servicePhone": "800906406"
+    },
+    "birthday": "1950-08-12",
+    "ip": "54.8.99.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Model once generation yard. Week organization stage century success friend. Image prevent of change. Dream onto best indicate race participant stand.",
+        "bio": "Single moment simply land meeting. Every book go course early. Key evidence force form American responsibility."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
