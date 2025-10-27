@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Mccarty",
+    "age": 86,
+    "address": {
+        "street": "Johnson Lake",
+        "city": "Stokesview",
+        "state": "Oklahoma",
+        "zip": "21755"
+    },
+    "contact": {
+        "phone": "860.906.2807x019",
+        "servicePhone": "800003594"
+    },
+    "birthday": "1939-23-05",
+    "ip": "195.188.60.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Like think again laugh. Base challenge day still discussion organization at anyone. Actually drive common wife huge camera.",
+        "bio": "College speech ready more today party.\nEffect city sister his join feeling service. Early happen explain. Fine race entire one store despite."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
