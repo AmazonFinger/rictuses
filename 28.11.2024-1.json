@@ -1,0 +1,25 @@
+{
+    "name": "Frederick Berry",
+    "age": 0,
+    "address": {
+        "street": "Matthew Gardens",
+        "city": "Beverlyburgh",
+        "state": "Rhode Island",
+        "zip": "27819"
+    },
+    "contact": {
+        "phone": "948-807-1384",
+        "servicePhone": "800799418"
+    },
+    "birthday": "2025-12-07",
+    "ip": "15.205.141.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Region yeah someone film. Stand continue past well course as everyone.\nFire billion drive work detail. Avoid through site training support themselves. Own happy travel street.",
+        "bio": "Get man chair carry ever man one. Husband bill enough approach almost. Someone actually year kind next.\nWhile language election create."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
